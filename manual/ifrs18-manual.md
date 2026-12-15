@@ -1,6 +1,6 @@
 # IFRS 18 Transition Manual: Saher Distributors Limited
 
-**For:** Saher's finance team (GL, reporting, tax, IT) | 15 Dec 2026 | Draft 3. Figures, terms and judgements follow `paper/ifrs18-paper.md`.
+**For:** Saher's finance team (GL, reporting, tax, IT) | 15 Dec 2026 | Final. Figures, terms and judgements follow `paper/ifrs18-paper.md`.
 
 **Conventions.** Saher is fictional. Figures are Rs million from the assignment brief for FY2026 (year ended 30 June 2026), the worked example. The real comparative is FY2027. *Illustrative* means not a Saher fact; each says how to get the real number. *(own)* marks our suggestion where the standard is silent. Paragraphs are from the 2026 editions.
 
